@@ -9,8 +9,8 @@
 This repository only contains a binary build of XMRig dependencies. 
 
 * [libuv](https://libuv.org/) 1.53.0
-* [OpenSSL](https://openssl-library.org/) 3.5.9
-* [hwloc](https://www.open-mpi.org/projects/hwloc) 2.15.0
+* [OpenSSL](https://openssl-library.org/) 3.5.10
+* [hwloc](https://www.open-mpi.org/projects/hwloc) 2.16.0
 
 These are the versions in `clang/arm64`, `gcc/x64`, `macos/*` and `msvc2026/*`.
 The other directories have older versions and are no longer supported.
